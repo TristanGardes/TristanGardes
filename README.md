@@ -13,6 +13,7 @@
 
 <p align="left"> 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" title="VS Code" alt="VS Code"/>
+  <img src="https://cdn.simpleicons.org/pycharm" width="40" height="40" title="PyCharm" alt="PyCharm"/> 
   <img src="https://cdn.simpleicons.org/jupyter" width="40" height="40" title="Jupyter Notebook" alt="Jupyter Notebook"/> 
   <img src="https://cdn.simpleicons.org/git" width="40" height="40" title="Git" alt="Git"/> 
   <img src="https://cdn.simpleicons.org/github" width="40" height="40" title="GitHub" alt="GitHub"/> </p>
